@@ -28,3 +28,7 @@
   --border-primary: #d1d5db;
   --border-hover: #b9c2d0;
 }
+
+body {
+  background-color: #080b12;
+}
