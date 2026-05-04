@@ -20,9 +20,11 @@
     </header>
     <main>
       <div class="top">
-        <div class="back-btn">
-          <img src="assets/back-arrow.svg" alt="" />
-          <p>Voltar</p>
+        <div class="back">
+          <a href="">
+            <img src="assets/back-arrow.svg" alt="" />
+            <p>Voltar</p>
+          </a>
         </div>
         <h1>Compras da semana</h1>
       </div>
@@ -35,39 +37,39 @@
             placeholder="Adicione um novo item"
           />
         </div>
-        <button type="submit">Adicionar item</button>
+        <button type="submit" id="btn">Adicionar item</button>
       </form>
 
       <ul class="shopping-list">
         <li id="item-1" class="item">
           <input type="checkbox" />
           <span>Pão de forma</span>
-          <img src="assets/icon-delete.svg" alt="" />
+          <button class="delete"><img src="assets/icon-delete.svg" alt="" /></button>
         </li>
 
         <li id="item-2" class="item">
           <input type="checkbox" />
           <span>Café preto</span>
-          <img src="assets/icon-delete.svg" alt="" />
+          <button class="delete"><img src="assets/icon-delete.svg" alt="" /></button>
         </li>
 
         <li id="item-5" class="item">
           <input type="checkbox" />
           <span>Suco de laranja</span>
-          <img src="assets/icon-delete.svg" alt="" />
+          <button class="delete"><img src="assets/icon-delete.svg" alt="" /></button>
         </li>
 
         <li id="item-4" class="item">
           <input type="checkbox" />
           <span>Bolacha</span>
-          <img src="assets/icon-delete.svg" alt="" />
+          <button class="delete"><img src="assets/icon-delete.svg" alt="" /></button>
         </li>
-        <li id="error">
-          <img src="assets/warning-circle-filled.svg" alt="">
+        </ul>
+        <div id="error">
+          <img src="assets/warning-circle-filled.svg" alt="" />
           <span>O item foi removido da lista</span>
-          <img src="assets/delete-small.svg" alt="">
-        </li>
-      </ul>
+          <button class="erase-message"><img src="assets/delete-small.svg" alt="" /></button>
+        </div>
     </main>
     <script src="script.js"></script>
   </body>
